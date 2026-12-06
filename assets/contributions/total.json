@@ -1,10 +1,10 @@
 {
   "schema": "aidevops.total-contributions/v1",
   "user": "marcusquinn",
-  "updated": "2026-11-01",
-  "through": "2026-10-31",
+  "updated": "2026-12-06",
+  "through": "2026-12-05",
   "metric": "GitHub contributionCalendar.totalContributions",
-  "total": 78127,
+  "total": 111664,
   "months": [
     {
       "month": "2014-01",
@@ -713,68 +713,78 @@
     },
     {
       "month": "2025-10",
-      "total": 5,
-      "cumulative": 617
+      "total": 3,
+      "cumulative": 615
     },
     {
       "month": "2025-11",
       "total": 857,
-      "cumulative": 1474
+      "cumulative": 1472
     },
     {
       "month": "2025-12",
       "total": 1298,
-      "cumulative": 2772
+      "cumulative": 2770
     },
     {
       "month": "2026-01",
       "total": 764,
-      "cumulative": 3536
+      "cumulative": 3534
     },
     {
       "month": "2026-02",
-      "total": 6422,
-      "cumulative": 9958
+      "total": 6425,
+      "cumulative": 9959
     },
     {
       "month": "2026-03",
-      "total": 17242,
-      "cumulative": 27200
+      "total": 17243,
+      "cumulative": 27202
     },
     {
       "month": "2026-04",
       "total": 12983,
-      "cumulative": 40183
+      "cumulative": 40185
     },
     {
       "month": "2026-05",
       "total": 6647,
-      "cumulative": 46830
+      "cumulative": 46832
     },
     {
       "month": "2026-06",
       "total": 3840,
-      "cumulative": 50670
+      "cumulative": 50672
     },
     {
       "month": "2026-07",
-      "total": 6088,
-      "cumulative": 56758
+      "total": 6089,
+      "cumulative": 56761
     },
     {
       "month": "2026-08",
       "total": 2914,
-      "cumulative": 59672
+      "cumulative": 59675
     },
     {
       "month": "2026-09",
       "total": 4469,
-      "cumulative": 64141
+      "cumulative": 64144
     },
     {
       "month": "2026-10",
-      "total": 13986,
-      "cumulative": 78127
+      "total": 13989,
+      "cumulative": 78133
+    },
+    {
+      "month": "2026-11",
+      "total": 25904,
+      "cumulative": 104037
+    },
+    {
+      "month": "2026-12",
+      "total": 7627,
+      "cumulative": 111664
     }
   ]
 }
