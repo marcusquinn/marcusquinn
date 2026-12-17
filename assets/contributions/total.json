@@ -1,10 +1,10 @@
 {
   "schema": "aidevops.total-contributions/v1",
   "user": "marcusquinn",
-  "updated": "2026-12-16",
-  "through": "2026-12-15",
+  "updated": "2026-12-17",
+  "through": "2026-12-16",
   "metric": "GitHub contributionCalendar.totalContributions",
-  "total": 120182,
+  "total": 120470,
   "months": [
     {
       "month": "2014-01",
@@ -783,8 +783,8 @@
     },
     {
       "month": "2026-12",
-      "total": 16145,
-      "cumulative": 120182
+      "total": 16433,
+      "cumulative": 120470
     }
   ]
 }
