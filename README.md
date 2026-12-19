@@ -53,15 +53,15 @@ _Assistant session sources: Antigravity CLI (agy), Antigravity, Claude Code, Cod
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-sonnet-5-5 | 388,633 | 840K | 119.5M | 55,164.1M | 1,827.6M | 96.8% | 9,873 | 2,789.8h |
-| claude-opus-5-5 | 223,661 | 756K | 80.9M | 34,394.3M | 771.7M | 97.8% | 1,136 | 1,451.0h |
+| claude-sonnet-5-5 | 387,701 | 838K | 119.2M | 55,030.3M | 1,821.0M | 96.8% | 9,853 | 2,783.1h |
+| claude-opus-5-5 | 223,232 | 755K | 80.7M | 34,325.8M | 770.5M | 97.8% | 1,136 | 1,448.9h |
 | gemini-4-neon | 38,644 | 244.4M | 38.8M | 10,779.2M | 0 | 97.8% | 181 | 205.3h |
 | deepseek-v4.1-flash | 35,828 | 77.1M | 7.2M | 4,683.2M | 0 | 98.4% | 355 | 193.0h |
-| gpt-6.3-astra | 29,841 | 336.8M | 14.2M | 3,770.2M | 0 | 91.8% | 666 | 144.5h |
+| gpt-6.3-astra | 29,850 | 336.9M | 14.2M | 3,771.4M | 0 | 91.8% | 666 | 144.5h |
 | gpt-6.2-sol | 10,979 | 321.9M | 2.2M | 1,063.4M | 293K | 76.7% | 294 | 46.2h |
 | claude-fable-5-2 | 7,544 | 17K | 5.4M | 1,108.0M | 49.5M | 95.7% | 111 | 54.2h |
-| gpt-6-luna | 3,786 | 143.6M | 7.4M | 39.3M | 0 | 21.5% | 1,078 | 52.7h |
-| claude-haiku-5-5 | 2,644 | 9K | 12.2M | 69.8M | 132.5M | 34.5% | 1,971 | 43.6h |
+| gpt-6-luna | 3,781 | 143.4M | 7.4M | 39.3M | 0 | 21.5% | 1,077 | 52.7h |
+| claude-haiku-5-5 | 2,638 | 9K | 12.2M | 69.8M | 132.1M | 34.6% | 1,967 | 43.5h |
 | gpt-6.2-astra | 2,502 | 46.9M | 865K | 326.4M | 226K | 87.4% | 29 | 20.3h |
 | gemini-4-hydrogen | 989 | 6.8M | 788K | 20.2M | 0 | 74.7% | 199 | 2.4h |
 | gemini-4-carbon | 143 | 1.1M | 152K | 5.8M | 0 | 83.4% | 32 | 0.5h |
@@ -89,16 +89,16 @@ _Assistant session sources: Antigravity CLI (agy), Antigravity, Claude Code, Cod
 | gpt-5.5 | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
 | gpt-5.6-sol | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
 | model-b | 1 | 10 | 2 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **745,671** | **1,183.6M** | **290.4M** | **111,466.6M** | **2,782.5M** | **96.6%** | **13,851** | **5,007.4h** |
+| **Total** | **744,308** | **1,183.5M** | **289.9M** | **111,265.5M** | **2,774.3M** | **96.6%** | **13,830** | **4,998.4h** |
 
-_115,723.2M total tokens processed. 96.6% cache hit rate._
+_115,513.4M total tokens processed. 96.6% cache hit rate._
 
 ## AI Model Usage (all time)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 772,347 | 1.8M | 283.9M | 118,377.1M | 2,896.5M | 97.6% | 2,311 | 4,980.5h |
-| claude-sonnet-5-5 | 470,566 | 1.0M | 146.8M | 66,190.5M | 2,273.9M | 96.7% | 11,803 | 3,373.1h |
+| claude-opus-5-5 | 772,379 | 1.8M | 283.9M | 118,379.8M | 2,896.6M | 97.6% | 2,312 | 4,980.6h |
+| claude-sonnet-5-5 | 470,634 | 1.0M | 146.9M | 66,198.2M | 2,274.2M | 96.7% | 11,807 | 3,373.4h |
 | claude-sonnet-4-6 | 317,151 | 249.2M | 99.5M | 23,951.5M | 987.9M | 95.1% | 9,476 | 1,398.1h |
 | gpt-5.6-sol | 291,384 | 1,527.8M | 73.1M | 35,068.6M | 0 | 95.8% | 4,148 | 2,719.4h |
 | gpt-5.5 | 256,489 | 1,244.1M | 48.4M | 22,336.1M | 0 | 94.7% | 6,494 | 2,209.6h |
@@ -109,7 +109,7 @@ _115,723.2M total tokens processed. 96.6% cache hit rate._
 | gpt-5.3-codex | 35,951 | 209.0M | 9.6M | 2,401.7M | 0 | 92.0% | 1,570 | 178.2h |
 | deepseek-v4.1-flash | 35,830 | 77.1M | 7.2M | 4,683.2M | 0 | 98.4% | 357 | 193.0h |
 | gpt-5.6-terra | 33,869 | 185.8M | 7.0M | 2,154.9M | 0 | 92.1% | 3,207 | 221.1h |
-| gpt-6.3-astra | 29,841 | 336.8M | 14.2M | 3,770.2M | 0 | 91.8% | 666 | 144.5h |
+| gpt-6.3-astra | 29,850 | 336.9M | 14.2M | 3,771.4M | 0 | 91.8% | 666 | 144.5h |
 | gpt-6-sol | 24,115 | 88.0M | 4.1M | 4,494.7M | 0 | 98.1% | 166 | 172.5h |
 | gpt-6-astra | 20,930 | 90.3M | 6.2M | 4,131.1M | 0 | 97.9% | 175 | 244.9h |
 | gpt-5.4 | 17,051 | 107.4M | 4.7M | 1,151.3M | 0 | 91.5% | 743 | 89.8h |
@@ -171,23 +171,23 @@ _115,723.2M total tokens processed. 96.6% cache hit rate._
 | model-b | 1 | 10 | 2 | 0 | 0 | 0.0% | 1 | 0.0h |
 | nemotron-3-super-free | 1 | 83K | 129 | 0 | 0 | 0.0% | 1 | 0.0h |
 | openai/gpt-6.1-sol | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **2,762,753** | **5,923.4M** | **930.3M** | **342,461.3M** | **7,475.5M** | **96.2%** | **57,767** | **18,745.3h** |
+| **Total** | **2,762,862** | **5,923.5M** | **930.4M** | **342,473.0M** | **7,475.9M** | **96.2%** | **57,772** | **18,745.7h** |
 
-_356,790.7M total tokens processed. 96.2% cache hit rate._
+_356,803.0M total tokens processed. 96.2% cache hit rate._
 
 ## AI Harness Usage
 
 | Harness | Requests (30d) | Tokens (30d) | Requests (all time) | Tokens (all time) | Sessions (all time) |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| OpenCode | 561,434 | 83,018.5M | 2,522,946 | 315,278.7M | 55,590 |
-| OpenCode 2 | 144,452 | 21,606.5M | 199,475 | 30,358.8M | 1,661 |
+| OpenCode | 560,195 | 82,831.9M | 2,523,002 | 315,285.9M | 55,593 |
+| OpenCode 2 | 144,328 | 21,583.3M | 199,528 | 30,363.9M | 1,663 |
 | Antigravity | 38,972 | 11,075.5M | 38,972 | 11,075.5M | 207 |
 | Antigravity CLI (agy) | 811 | 22.5M | 811 | 22.5M | 207 |
 | Codex | 2 | 39K | 386 | 45.2M | 12 |
 | Claude Code | 0 | 0 | 113 | 8.2M | 85 |
 | Gemini CLI | 0 | 0 | 30 | 457K | 3 |
 | Amp | 0 | 0 | 20 | 1.1M | 2 |
-| **Total** | **745,671** | **115,723.2M** | **2,762,753** | **356,790.7M** | **57,767** |
+| **Total** | **744,308** | **115,513.4M** | **2,762,862** | **356,803.0M** | **57,772** |
 
 _Counts combine local harness logs across installed coding assistants (OpenCode, OpenCode 2, Antigravity, agy, Claude Code, Codex, Amp, Hermes, Pi, Gemini CLI). Terminal multiplexers such as Herdr attribute usage to each underlying harness without double-counting._
 <!-- STATS-END -->
@@ -255,7 +255,7 @@ _Counts combine local harness logs across installed coding assistants (OpenCode,
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-19 07:21 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-19 08:26 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
