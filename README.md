@@ -53,36 +53,34 @@ _Assistant session sources: Antigravity CLI (agy), Antigravity, Claude Code, Cod
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| gpt-6.3-astra | 20,834 | 246.6M | 10.9M | 2,798.9M | 0 | 91.9% | 400 | 104.4h |
-| gemini-4-neon | 19,176 | 129.3M | 19.0M | 5,239.7M | 0 | 97.6% | 92 | 101.0h |
+| gpt-6.3-astra | 20,798 | 246.7M | 10.8M | 2,794.8M | 0 | 91.9% | 401 | 104.3h |
+| gemini-4-neon | 19,079 | 128.2M | 18.8M | 5,196.9M | 0 | 97.6% | 94 | 100.3h |
 | claude-opus-5-5 | 6,521 | 29K | 2.4M | 868.9M | 26.6M | 97.0% | 201 | 24.9h |
-| claude-sonnet-5-5 | 4,586 | 110K | 1.5M | 360.1M | 20.9M | 94.5% | 395 | 21.9h |
+| claude-sonnet-5-5 | 4,553 | 110K | 1.5M | 357.8M | 20.7M | 94.5% | 392 | 21.8h |
 | gemini-4-hydrogen | 228 | 1.2M | 168K | 3.1M | 0 | 71.7% | 55 | 0.3h |
-| gpt-6-luna | 189 | 617K | 24K | 1.5M | 0 | 72.0% | 32 | 0.3h |
+| gpt-6-luna | 195 | 627K | 25K | 1.6M | 0 | 72.2% | 34 | 0.3h |
 | gemini-4-carbon | 116 | 856K | 87K | 4.7M | 0 | 84.7% | 29 | 0.3h |
 | gemini-helium | 94 | 598K | 122K | 1.7M | 0 | 74.9% | 19 | 0.3h |
 | claude-haiku-5-5 | 64 | 232 | 74K | 936K | 2.5M | 26.9% | 46 | 0.5h |
 | gpt-6-astra | 2 | 13K | 308 | 25K | 0 | 65.6% | 1 | 0.0h |
-| model-a | 2 | 20 | 4 | 0 | 0 | 0.0% | 2 | 0.0h |
-| model-b | 1 | 10 | 2 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **51,813** | **379.4M** | **34.4M** | **9,279.9M** | **50.2M** | **95.6%** | **1,263** | **254.0h** |
+| **Total** | **51,650** | **378.5M** | **34.2M** | **9,230.8M** | **50.0M** | **95.6%** | **1,263** | **253.1h** |
 
-_9,744.1M total tokens processed. 95.6% cache hit rate._
+_9,693.6M total tokens processed. 95.6% cache hit rate._
 
 ## AI Model Usage (last 30 days)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-sonnet-5-5 | 355,977 | 873K | 109.8M | 50,353.3M | 1,644.4M | 96.8% | 9,290 | 2,536.7h |
-| claude-opus-5-5 | 209,222 | 729K | 76.1M | 32,136.3M | 729.5M | 97.8% | 1,123 | 1,354.4h |
-| gemini-4-neon | 40,133 | 255.4M | 40.2M | 11,166.1M | 0 | 97.8% | 192 | 213.0h |
+| claude-sonnet-5-5 | 354,802 | 871K | 109.4M | 50,198.7M | 1,639.2M | 96.8% | 9,266 | 2,529.2h |
+| claude-opus-5-5 | 208,816 | 728K | 75.9M | 32,072.4M | 727.7M | 97.8% | 1,121 | 1,351.5h |
+| gemini-4-neon | 40,224 | 255.8M | 40.3M | 11,175.4M | 0 | 97.8% | 194 | 213.2h |
 | deepseek-v4.1-flash | 35,828 | 77.1M | 7.2M | 4,683.2M | 0 | 98.4% | 355 | 193.0h |
-| gpt-6.3-astra | 33,236 | 357.1M | 16.0M | 4,223.8M | 0 | 92.2% | 743 | 161.4h |
+| gpt-6.3-astra | 33,400 | 358.4M | 16.1M | 4,248.4M | 0 | 92.2% | 745 | 162.1h |
 | gpt-6.2-sol | 10,979 | 321.9M | 2.2M | 1,063.4M | 293K | 76.7% | 294 | 46.2h |
 | claude-fable-5-2 | 7,544 | 17K | 5.4M | 1,108.0M | 49.5M | 95.7% | 111 | 54.2h |
-| gpt-6-luna | 3,583 | 135.0M | 7.1M | 38.0M | 0 | 22.0% | 988 | 50.5h |
+| gpt-6-luna | 3,586 | 134.8M | 7.1M | 38.0M | 0 | 22.0% | 989 | 50.4h |
 | gpt-6.2-astra | 2,502 | 46.9M | 865K | 326.4M | 226K | 87.4% | 29 | 20.3h |
-| claude-haiku-5-5 | 2,402 | 8K | 10.9M | 69.7M | 117.6M | 37.2% | 1,760 | 39.1h |
+| claude-haiku-5-5 | 2,393 | 8K | 10.8M | 69.7M | 117.0M | 37.3% | 1,752 | 38.9h |
 | gemini-4-hydrogen | 1,065 | 7.3M | 856K | 21.5M | 0 | 74.7% | 220 | 2.5h |
 | gemini-4-carbon | 145 | 1.1M | 160K | 5.8M | 0 | 83.2% | 33 | 0.5h |
 | minimax-m4 | 139 | 509K | 127K | 16.4M | 0 | 97.0% | 12 | 1.1h |
@@ -110,9 +108,9 @@ _9,744.1M total tokens processed. 95.6% cache hit rate._
 | gpt-5.5 | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
 | gpt-5.6-sol | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
 | model-b | 1 | 10 | 2 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **703,187** | **1,207.4M** | **277.7M** | **105,239.9M** | **2,542.2M** | **96.6%** | **13,319** | **4,675.9h** |
+| **Total** | **701,855** | **1,208.9M** | **277.3M** | **105,055.5M** | **2,534.6M** | **96.6%** | **13,299** | **4,666.2h** |
 
-_109,267.3M total tokens processed. 96.6% cache hit rate._
+_109,076.4M total tokens processed. 96.6% cache hit rate._
 
 ## AI Model Usage (all time)
 
@@ -125,16 +123,16 @@ _109,267.3M total tokens processed. 96.6% cache hit rate._
 | gpt-5.5 | 256,489 | 1,244.1M | 48.4M | 22,336.1M | 0 | 94.7% | 6,494 | 2,209.6h |
 | claude-opus-4-6 | 165,983 | 112.2M | 60.1M | 16,297.3M | 687.8M | 95.3% | 4,505 | 816.2h |
 | gpt-6.1-sol | 144,286 | 393.7M | 28.6M | 16,039.9M | 0 | 97.6% | 3,065 | 1,004.0h |
-| gemini-4-neon | 40,133 | 255.4M | 40.2M | 11,166.1M | 0 | 97.8% | 192 | 213.0h |
+| gemini-4-neon | 40,224 | 255.8M | 40.3M | 11,175.4M | 0 | 97.8% | 194 | 213.2h |
 | claude-opus-4-7 | 39,573 | 52K | 38.3M | 5,405.7M | 325.5M | 94.3% | 420 | 320.7h |
 | gpt-5.3-codex | 35,951 | 209.0M | 9.6M | 2,401.7M | 0 | 92.0% | 1,570 | 178.2h |
 | deepseek-v4.1-flash | 35,830 | 77.1M | 7.2M | 4,683.2M | 0 | 98.4% | 357 | 193.0h |
 | gpt-5.6-terra | 33,869 | 185.8M | 7.0M | 2,154.9M | 0 | 92.1% | 3,207 | 221.1h |
-| gpt-6.3-astra | 33,236 | 357.1M | 16.0M | 4,223.8M | 0 | 92.2% | 743 | 161.4h |
+| gpt-6.3-astra | 33,400 | 358.4M | 16.1M | 4,248.4M | 0 | 92.2% | 745 | 162.1h |
 | gpt-6-sol | 24,115 | 88.0M | 4.1M | 4,494.7M | 0 | 98.1% | 166 | 172.5h |
 | gpt-6-astra | 20,930 | 90.3M | 6.2M | 4,131.1M | 0 | 97.9% | 175 | 244.9h |
 | gpt-5.4 | 17,051 | 107.4M | 4.7M | 1,151.3M | 0 | 91.5% | 743 | 89.8h |
-| gpt-6-luna | 16,612 | 480.4M | 21.2M | 352.4M | 15K | 42.3% | 4,574 | 130.6h |
+| gpt-6-luna | 16,618 | 480.5M | 21.2M | 352.4M | 15K | 42.3% | 4,576 | 130.7h |
 | gpt-5.6-luna | 12,056 | 144.0M | 2.6M | 1,057.9M | 0 | 88.0% | 3,250 | 84.8h |
 | gpt-6.2-sol | 10,979 | 321.9M | 2.2M | 1,063.4M | 293K | 76.7% | 294 | 46.2h |
 | claude-fable-5-2 | 9,093 | 21K | 6.2M | 1,351.4M | 56.7M | 96.0% | 113 | 63.1h |
@@ -193,23 +191,23 @@ _109,267.3M total tokens processed. 96.6% cache hit rate._
 | model-b | 1 | 10 | 2 | 0 | 0 | 0.0% | 1 | 0.0h |
 | nemotron-3-super-free | 1 | 83K | 129 | 0 | 0 | 0.0% | 1 | 0.0h |
 | openai/gpt-6.1-sol | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **2,769,031** | **5,955.9M** | **934.1M** | **343,435.3M** | **7,480.6M** | **96.2%** | **58,010** | **18,775.5h** |
+| **Total** | **2,769,292** | **5,957.6M** | **934.3M** | **343,469.3M** | **7,480.6M** | **96.2%** | **58,016** | **18,776.3h** |
 
-_357,806.1M total tokens processed. 96.2% cache hit rate._
+_357,842.0M total tokens processed. 96.2% cache hit rate._
 
 ## AI Harness Usage
 
 | Harness | Requests (30d) | Tokens (30d) | Requests (all time) | Tokens (all time) | Sessions (all time) |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| OpenCode | 515,462 | 76,001.8M | 2,523,033 | 315,280.4M | 55,659 |
-| OpenCode 2 | 146,275 | 21,763.5M | 204,001 | 30,968.7M | 1,779 |
+| OpenCode | 513,869 | 75,774.9M | 2,523,033 | 315,280.4M | 55,659 |
+| OpenCode 2 | 146,445 | 21,789.6M | 204,171 | 30,994.7M | 1,783 |
 | Antigravity | 40,371 | 11,464.9M | 40,371 | 11,464.9M | 216 |
-| Antigravity CLI (agy) | 1,077 | 36.9M | 1,077 | 36.9M | 254 |
+| Antigravity CLI (agy) | 1,168 | 46.7M | 1,168 | 46.7M | 256 |
 | Codex | 2 | 39K | 386 | 45.2M | 12 |
 | Claude Code | 0 | 0 | 113 | 8.2M | 85 |
 | Gemini CLI | 0 | 0 | 30 | 457K | 3 |
 | Amp | 0 | 0 | 20 | 1.1M | 2 |
-| **Total** | **703,187** | **109,267.3M** | **2,769,031** | **357,806.1M** | **58,010** |
+| **Total** | **701,855** | **109,076.4M** | **2,769,292** | **357,842.0M** | **58,016** |
 
 _Counts combine local harness logs across installed coding assistants (OpenCode, OpenCode 2, Antigravity, agy, Claude Code, Codex, Amp, Hermes, Pi, Gemini CLI). Terminal multiplexers such as Herdr attribute usage to each underlying harness without double-counting._
 <!-- STATS-END -->
@@ -277,7 +275,7 @@ _Counts combine local harness logs across installed coding assistants (OpenCode,
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-20 16:15 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-20 17:18 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
